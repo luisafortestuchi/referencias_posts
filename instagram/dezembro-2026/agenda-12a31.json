@@ -1,0 +1,153 @@
+{
+ "12-12": {
+  "titulo": "TDAH x concentração (Reels)",
+  "action": "create_video_post",
+  "params": {
+   "video_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/09-tdah-concentracao/tdah-reels.mp4",
+   "cover_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/09-tdah-concentracao/capa-reels.jpg",
+   "share_to_feed": true,
+   "caption": "Esquecer o que ia fazer, abrir mil abas e não terminar nenhuma, reler a mesma página três vezes... Isso é TDAH?\n\nNem sempre. Sono ruim, ansiedade, depressão, excesso de telas e de tarefas, alterações hormonais e alguns medicamentos também atrapalham a concentração.\n\nO TDAH é um diagnóstico clínico: os sintomas existem desde a infância, aparecem em mais de um contexto e trazem prejuízo real. Teste de internet não fecha diagnóstico. Uma avaliação cuidadosa, sim.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#tdah #concentracao #foco #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Esquecer o que ia fazer, abrir mil abas e não term"
+ },
+ "14-12": {
+  "titulo": "Burnout",
+  "action": "create_carousel_post",
+  "params": {
+   "image_urls": [
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-01.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-02.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-03.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-04.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-05.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/10-burnout/lamina-06.jpg"
+   ],
+   "caption": "Você entrega tudo, cumpre prazos, resolve problemas... e chega em casa sem energia para nada. O descanso do fim de semana já não dá conta.\n\nO burnout é o esgotamento causado pelo estresse crônico no trabalho. Não é fraqueza nem falta de esforço. E muitas vezes vem acompanhado de ansiedade e depressão.\n\nReconhecer os sinais cedo faz diferença. Cuidar de você também é produtividade.\n\nEnvie para alguém que está no limite.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#burnout #esgotamento #saudemental #trabalho #psiquiatria"
+  },
+  "inicio_legenda": "Você entrega tudo, cumpre prazos, resolve problema"
+ },
+ "16-12": {
+  "titulo": "Antidepressivo e emoções apagadas",
+  "action": "create_carousel_post",
+  "params": {
+   "image_urls": [
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-01.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-02.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-03.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-04.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-05.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/11-apatia-antidepressivo/lamina-06.jpg"
+   ],
+   "caption": "\"Não fico mais triste, mas também não sinto alegria.\" Já ouviu ou sentiu isso?\n\nO embotamento emocional é um efeito conhecido de alguns antidepressivos e também pode fazer parte da própria depressão. A boa notícia: existem ajustes possíveis.\n\nO mais importante: não interrompa o tratamento por conta própria. Converse com o seu psiquiatra sobre o que você está sentindo. É assim que o tratamento fica do seu jeito.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#antidepressivo #depressao #saudemental #psiquiatria #tratamento"
+  },
+  "inicio_legenda": "\"Não fico mais triste, mas também não sinto alegri"
+ },
+ "18-12": {
+  "titulo": "Perimenopausa ou depressão",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/12-perimenopausa/perimenopausa-feed.jpg",
+   "caption": "Irritabilidade, choro fácil, insônia, cansaço, falta de vontade. É a perimenopausa ou é depressão?\n\nOs sintomas se misturam, e as duas coisas podem acontecer juntas. As oscilações hormonais dessa fase aumentam o risco de depressão, principalmente em quem já teve episódios antes.\n\nPor isso, avaliação cuidadosa é essencial: o tratamento certo depende do diagnóstico certo. Você não precisa atravessar essa fase sofrendo em silêncio.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#perimenopausa #menopausa #depressao #saudedamulher #psiquiatria"
+  },
+  "inicio_legenda": "Irritabilidade, choro fácil, insônia, cansaço, fal"
+ },
+ "19-12": {
+  "titulo": "Você dorme, mas acorda cansado",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/13-acorda-cansado/acorda-cansado-feed.jpg",
+   "caption": "Dormir oito horas e acordar como se não tivesse dormido nada. Quantidade não é tudo: a qualidade do sono importa.\n\nAnsiedade, depressão, apneia do sono, álcool à noite, telas na cama, horários irregulares e alterações hormonais estão entre as causas mais comuns.\n\nSe o cansaço ao acordar é frequente, vale investigar. Sono reparador é base da saúde mental.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#sono #cansaco #insonia #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Dormir oito horas e acordar como se não tivesse do"
+ },
+ "21-12": {
+  "titulo": "Nem sempre é insônia (Reels)",
+  "action": "create_video_post",
+  "params": {
+   "video_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/14-mente-nao-desliga/mente-nao-desliga-reels.mp4",
+   "cover_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/14-mente-nao-desliga/capa-reels.jpg",
+   "share_to_feed": true,
+   "caption": "Você deita exausta, apaga a luz... e o cérebro resolve fazer a revisão do dia inteiro. Por que isso acontece justo na hora de dormir?\n\nDurante o dia, a gente adia o que sente: a conversa que incomodou, a preocupação com alguém, o cansaço que não teve espaço. À noite, sem tarefas e sem barulho, tudo isso volta de uma vez. Não é falta de sono. É a mente pedindo atenção.\n\nPor isso, nem sempre o caminho é só \"dormir mais\". Às vezes é olhar para a ansiedade, para o excesso de cobrança ou para um luto que ficou guardado.\n\nSe isso acontece quase todas as noites, vale conversar sobre o que a sua mente está tentando dizer.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#sono #ansiedade #insonia #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Você deita exausta, apaga a luz... e o cérebro res"
+ },
+ "23-12": {
+  "titulo": "Nem toda pessoa difícil é narcisista",
+  "action": "create_carousel_post",
+  "params": {
+   "image_urls": [
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-01.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-02.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-03.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-04.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-05.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/15-narcisista/lamina-06.jpg"
+   ],
+   "caption": "Você já chamou alguém de narcisista? Antes de usar a palavra, vale entender o que ela realmente significa, e por que isso faz diferença para você.\n\n\"Ele é narcisista.\" \"Minha mãe é narcisista.\" \"Meu chefe é narcisista.\" A palavra virou explicação para quase todo conflito.\n\nMas o transtorno de personalidade narcisista é um diagnóstico clínico: um padrão persistente de grandiosidade, necessidade de admiração e pouca empatia, presente em várias áreas da vida. Pessoas egoístas, grosseiras ou difíceis nem sempre têm um transtorno.\n\nIsso não diminui o que você sente. Relações que machucam merecem atenção, com ou sem rótulo. A mente humana é mais complexa do que os seus rótulos.\n\nEnvie para alguém que precisa ler isso.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#narcisismo #relacionamentos #saudemental #psiquiatria #autocuidado"
+  },
+  "inicio_legenda": "Você já chamou alguém de narcisista? Antes de usar"
+ },
+ "24-12": {
+  "titulo": "Véspera de Natal",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/16-vespera-natal/vespera-natal-feed.jpg",
+   "caption": "Você também sente que precisa deixar tudo perfeito para o Natal dar certo?\n\nA ceia não precisa sair perfeita. A casa não precisa estar impecável. E você não precisa dar conta de tudo e de todos.\n\nNesta véspera de Natal, escolha estar presente: uma conversa sem pressa, um abraço demorado, um momento de silêncio só seu. E, se a família traz conflitos, você também pode colocar limites com gentileza.\n\nCuidar de você hoje também é celebrar.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#natal #vesperadenatal #saudemental #presenca #psiquiatria"
+  },
+  "inicio_legenda": "Você também sente que precisa deixar tudo perfeito"
+ },
+ "25-12": {
+  "titulo": "Natal",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/17-natal/natal-feed.jpg",
+   "caption": "Feliz Natal!\n\nDepois de um ano inteiro de cobranças, metas e correria, que este dia seja de pausa de verdade. Descansar não é perder tempo nem é preguiça: é parte do cuidado com a saúde mental.\n\nDesejo a você e à sua família um Natal leve, com afeto, presença e paz.\n\nCom carinho,\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliznatal #natal #saudemental #descanso #psiquiatria"
+  },
+  "inicio_legenda": "Feliz Natal!\n\nDepois de um ano inteiro de cobrança"
+ },
+ "26-12": {
+  "titulo": "Álcool e sono",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/18-alcool-e-sono/alcool-e-sono-feed.jpg",
+   "caption": "Aquela taça de vinho para relaxar antes de dormir pode ser o motivo de você acordar cansado. Entenda por quê.\n\nO álcool até ajuda a pegar no sono, mas atrapalha a qualidade dele.\n\nNa segunda metade da noite, o sono fica mais leve e fragmentado, há mais despertares, menos sono REM e mais roncos. Resultado: você dorme, mas acorda cansado. Com o tempo, o hábito também pode piorar a ansiedade e o humor.\n\nNas festas de fim de ano, vale lembrar: moderação, água entre um copo e outro e um intervalo entre a última dose e a hora de deitar.\n\nSe você precisa beber para conseguir dormir, converse com um profissional.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#sono #alcool #insonia #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Aquela taça de vinho para relaxar antes de dormir "
+ },
+ "28-12": {
+  "titulo": "O antidepressivo não funcionou?",
+  "action": "create_carousel_post",
+  "params": {
+   "image_urls": [
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-01.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-02.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-03.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-04.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-05.jpg",
+    "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/19-antidepressivo-nao-funcionou/lamina-06.jpg"
+   ],
+   "caption": "Tomou antidepressivo, esperou, e nada mudou? Isso não quer dizer que o tratamento não serve para você.\n\nNem sempre significa que o tratamento não serve para você. O antidepressivo leva semanas para agir, a dose precisa ser ajustada e, às vezes, existe outra condição por trás dos sintomas, como ansiedade, uso de álcool, alterações hormonais ou de tireoide.\n\nExistem várias estratégias quando a primeira tentativa não traz o resultado esperado. O caminho é ajustar o plano com o seu psiquiatra, e nunca parar ou mudar a medicação por conta própria.\n\nSalve este post e compartilhe com quem está nessa fase.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#antidepressivo #depressao #tratamento #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Tomou antidepressivo, esperou, e nada mudou? Isso "
+ },
+ "30-12": {
+  "titulo": "Canetas para emagrecer e saúde mental",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/20-canetas-emagrecimento/canetas-feed.jpg",
+   "caption": "Perdeu peso com a caneta, mas continua se olhando no espelho do mesmo jeito? A balança muda rápido. A mente, nem sempre.\n\nCom indicação e acompanhamento médico, essas medicações podem trazer benefícios reais para a saúde.\n\nMas emagrecer também envolve a mente: a relação com a comida, a imagem corporal, a ansiedade e o humor. A balança pode mudar rápido, e a forma como você se enxerga nem sempre acompanha. Quem tem histórico de compulsão, transtorno alimentar ou depressão precisa de atenção redobrada.\n\nUse apenas com prescrição e acompanhamento, e avise seu médico se notar mudanças no humor, no sono ou na forma como se relaciona com a comida.\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#emagrecimento #saudemental #imagemcorporal #psiquiatria #autocuidado"
+  },
+  "inicio_legenda": "Perdeu peso com a caneta, mas continua se olhando "
+ },
+ "31-12": {
+  "titulo": "Ano Novo (Reels)",
+  "action": "create_video_post",
+  "params": {
+   "video_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/21-ano-novo/ano-novo-reels.mp4",
+   "cover_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/5dbe8e43c5cc833a0d48172e6e203a7acb40a27c/instagram/dezembro-2026/21-ano-novo/capa-reels.jpg",
+   "share_to_feed": true,
+   "caption": "Que 2027 comece com mais gentileza com você.\n\nMenos cobrança, mais pausa. Menos comparação, mais respeito pelo seu próprio tempo. E a certeza de que pedir ajuda também é uma forma de cuidar de si.\n\nObrigada por me acompanhar em 2026. Feliz Ano Novo!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#anonovo #feliz2027 #saudemental #autocuidado #psiquiatria"
+  },
+  "inicio_legenda": "Que 2027 comece com mais gentileza com você.\n\nMeno"
+ }
+}
