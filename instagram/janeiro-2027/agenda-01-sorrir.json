@@ -1,0 +1,20 @@
+{
+ "em-pe": {
+  "titulo": "Feliz 2027 em pé",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/54d917653cfb3dcbde46bb961d810972d6df5591/instagram/janeiro-2027/01-01-sorrir-em-pe/sorrir-em-pe.jpg",
+   "caption": "Saúde, amor, boas risadas e gente querida por perto. É o que eu desejo para você neste ano que começa.\n\nFeliz 2027!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #alegria #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Saúde, amor, boas risadas e gente querida por pert"
+ },
+ "de-perto": {
+  "titulo": "Feliz 2027 de perto",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/54d917653cfb3dcbde46bb961d810972d6df5591/instagram/janeiro-2027/01-01-sorrir-de-perto/sorrir-de-perto.jpg",
+   "caption": "Saúde, amor, boas risadas e gente querida por perto. É o que eu desejo para você neste ano que começa.\n\nFeliz 2027!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #alegria #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Saúde, amor, boas risadas e gente querida por pert"
+ }
+}
