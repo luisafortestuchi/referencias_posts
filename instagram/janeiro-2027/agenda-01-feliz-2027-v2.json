@@ -1,0 +1,20 @@
+{
+ "01-01-sol": {
+  "titulo": "Feliz 2027 (nascer do sol)",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/edf1bed9aa5110c34870cd814ac55606178ff05d/instagram/janeiro-2027/01-01-feliz-2027-sol/feliz-2027-sol.jpg",
+   "caption": "Há risos que você ainda não deu. Lugares que ainda não viu. Pessoas que ainda vai amar.\n\nSe 2026 foi difícil, ele não tem a última palavra sobre a sua vida.\n\nQue 2027 devolva a você a vontade de fazer planos. Feliz ano novo!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #esperança #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Há risos que você ainda não deu. Lugares que ainda"
+ },
+ "01-01-foto": {
+  "titulo": "Feliz 2027 (foto)",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/edf1bed9aa5110c34870cd814ac55606178ff05d/instagram/janeiro-2027/01-01-feliz-2027-foto/feliz-2027-foto.jpg",
+   "caption": "Há risos que você ainda não deu. Lugares que ainda não viu. Pessoas que ainda vai amar.\n\nSe 2026 foi difícil, ele não tem a última palavra sobre a sua vida.\n\nQue 2027 devolva a você a vontade de fazer planos. Feliz ano novo!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #esperança #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Há risos que você ainda não deu. Lugares que ainda"
+ }
+}
