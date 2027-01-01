@@ -1,0 +1,11 @@
+{
+ "01-01": {
+  "titulo": "Feliz 2027",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/7c867abb37a88edb8d5baac899e8bfe7f18fe7d6/instagram/janeiro-2027/01-01-feliz-2027/feliz-2027-feed.jpg",
+   "caption": "Ouvir cada paciente como um mundo único me ensinou que ninguém é só aquilo que está doendo.\n\nEm 2027, olhe para o seu mundo com a mesma atenção que você dá ao dos outros. E, se precisar reconstruir alguma parte, não faça isso sem companhia.\n\nFeliz ano novo!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #saudemental #escuta #psiquiatria"
+  },
+  "inicio_legenda": "Ouvir cada paciente como um mundo único me ensinou"
+ }
+}
