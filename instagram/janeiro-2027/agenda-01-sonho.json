@@ -1,0 +1,11 @@
+{
+ "01-01": {
+  "titulo": "Já foi um sonho",
+  "action": "create_image_post",
+  "params": {
+   "image_url": "https://raw.githubusercontent.com/luisafortestuchi/referencias_posts/537c0df9e062bf1333507ff29936d311cfef7db1/instagram/janeiro-2027/01-01-sonho/sonho-feed.jpg",
+   "caption": "Uma casa, um amor, uma profissão, uma viagem. Antes de existir, tudo isso morou na imaginação de alguém.\n\nO que você sonha hoje pode ser a vida que vai agradecer amanhã.\n\nSonhe grande. Feliz 2027!\n\nDra. Luisa Forte Stuchi · Psiquiatra · CRM 8315/MT · RQE 3544\n@draluisafortestuchipsiquiatra\n\n#feliz2027 #anonovo #sonhos #saudemental #psiquiatria"
+  },
+  "inicio_legenda": "Uma casa, um amor, uma profissão, uma viagem. Ante"
+ }
+}
